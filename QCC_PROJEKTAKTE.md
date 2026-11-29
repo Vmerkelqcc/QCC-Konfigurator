@@ -1,6 +1,6 @@
 # QCC – zentrale Projektakte
 
-**Stand der Projektakte:** 22.11.2026<br>
+**Stand der Projektakte:** 29.11.2026<br>
 **Status:** Arbeitsgrundlage für neue ChatGPT-Chats; keine technische Abnahme  
 **Repository:** `Vmerkelqcc/QCC-Konfigurator` (öffentlich)
 
@@ -13,6 +13,11 @@ QCC ist ein bereits bestehender Konfigurator mit Eingaben, Zeichnungen, Berechnu
 Der Betreiber hat keine Programmiererfahrung und benötigt einen nachvollziehbaren, möglichst wartungsarmen Arbeitsablauf. Änderungen sollen nicht dazu führen, dass zuvor funktionierende Bereiche unbemerkt kaputtgehen.
 
 ## 2. Bestätigter Entwicklungs- und Veröffentlichungsstand
+
+- **QCC 8.79, freigegebene private Testfassung 43** wurde am 29.11.2026 an der unveränderten [Händleradresse](https://vmerkelqcc.github.io/QCC-Konfigurator/haendler.html) veröffentlicht. [Veröffentlichungscommit](https://github.com/Vmerkelqcc/QCC-Konfigurator/commit/b83dd3d7fc07c8b46702d38272b60fbfc6143775). Die Händlerdatei bleibt vollständig verschlüsselt; bestehendes Passwort und Anmelde-/Sitzungshülle wurden beibehalten. In diesem Commit wurde ausschließlich `haendler.html` geändert.
+- Vorprüfung: Quellstand und Ausgangs-LIVE gesichert, Einfügestelle der Abmeldung parsergestützt am tatsächlichen Dokumentende geprüft, alle 111 ursprünglichen Skriptblöcke unverändert, Verschlüsselung/Entschlüsselung bytegenau über zwei Schnittstellen abgeglichen, falsches Passwort kryptografisch abgelehnt. Acht kontrollierte Modellprüfungen der nativen Sitzungsvalidierung bestanden. Der Betreiber bestätigte Anmeldung und Abmeldung an der vorbereiteten verschlüsselten Datei; ein Zugang über Vorwärts wurde nicht beobachtet, Vorwärts war nicht verfügbar.
+- **Offene praktische Prüfungen und ausdrückliche Betreiberfreigabe:** Browser-Neuladen, Tab-Duplikat, Browser-Wiederherstellung und echter Acht-Stunden-Ablauf wurden in dieser Runde nicht praktisch bestätigt. Die Browserautomation wurde wegen nicht zuverlässig ermittelbarer Browseradresse beendet. Der Betreiber wurde über diese konkreten Lücken informiert und hat den Upload ausdrücklich dennoch freigegeben. Keine vollständige Browser- oder Funktionsabnahme behauptet; browserseitige Nachprüfung am LIVE-Link bleibt offen.
+- Auslieferung am 29.11.2026 um 20:29 MEZ bestätigt: unveränderter LIVE-Link, zusätzlicher Cache-Buster und Datei aus dem Veröffentlichungscommit liefern HTTP 200 und bytegenau dieselbe geprüfte verschlüsselte Datei. GitHub-Pages-Build erfolgreich. Bereits geöffnete Seiten können ein Neuladen benötigen. Vorheriger Stand wiederherstellbar über Commit `0a2c4e49704cbb4d5db181f850eaa5aa0e332d5d` und Branch `backup/live-2026-11-29-before-private-test43`.
 
 - **QCC 8.79, freigegebener Teststand 22** wurde am 22.11.2026 an der bestehenden Händleradresse veröffentlicht. Die Aktualisierung umfasst unter anderem Kantteile mit Gruppenauswahl und Konturanschlag, die zugeordneten Excel-Kilopreise, kompakte Sammel-PDFs mit bemaßten Profilskizzen sowie Zoom, Verschieben und gemeinsame Längeneingabe in der Draufsicht der Mauerabdeckung. Zentimetermaße im PDF werden mit höchstens einer Nachkommastelle angezeigt. [Händlerseite](https://vmerkelqcc.github.io/QCC-Konfigurator/haendler.html) · [Veröffentlichungscommit](https://github.com/Vmerkelqcc/QCC-Konfigurator/commit/dbeab4349d4e9bab97a9b9dc58bb623539794493)
 - Vor dem Upload wurden die verschlüsselte Datei und ihre HTML-Struktur sowie die Browserabläufe für Anmeldung, Neuladen, Navigation, kopierte Sitzungsdaten in einem zweiten Tab, Browser-Wiederherstellung, Zeitablauf und Abmelden geprüft. Kantteilzeichnung, eine Excel-Preisreferenz und ein PDF mit zwei Positionen wurden geprüft. Die Händleradresse lieferte bytegenau die geprüfte Datei aus. Anmeldung, Neuladen und Abmelden wurden mit dieser ausgelieferten Datei in Chromium bestätigt.
