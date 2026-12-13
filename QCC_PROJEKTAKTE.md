@@ -101,3 +101,22 @@ Für einen neuen Chat möglichst diesen Einstieg verwenden:
 > Wir arbeiten am bestehenden QCC-Konfigurator. Lies bitte zuerst die aktuelle Datei `QCC_PROJEKTAKTE.md` im GitHub-Repository `Vmerkelqcc/QCC-Konfigurator`, prüfe den neuesten Code- und Versionsstand und frage nur nach fehlenden entscheidenden Informationen. Nichts auf Grundlage veralteter Versionen überschreiben. Vorrang: bestehende Fehler beheben und Regressionstests aufbauen; neue Funktionen erst danach. Beachte, dass das Repository öffentlich ist.
 
 **Hinweis:** Nicht jeder Chat bzw. jede Desktop-App-Sitzung hat automatisch GitHub-Zugriff. Dann muss die Akte über eine verfügbare Verbindung gelesen oder manuell bereitgestellt werden.
+
+
+## 13.12.2026 – Freigegebene VMX-Testfassung als verschlüsselte Händlerfassung
+
+Die vom Betreiber geprüfte private Testfassung wurde ausdrücklich für die öffentliche Aktualisierung freigegeben. Der bestehende Pfad haendler.html und das bisherige Passwort bleiben erhalten. Die Öffnungsseite trägt VMX und Anmelden ohne Versionsnummer; auch der Anwendungstitel enthält keine Versionsnummer.
+
+Enthalten sind die übersichtlichere Navigation mit Projektmappe und lokalen Projektdateien, Bauteil-/Profilbearbeitung, optionale Zuschnittansichten und Deckmaßansicht sowie Mauerlängen direkt in der Zeichnung mit gemeinsamem OK. Die freigegebenen Berechnungs-, Excel-, PDF- und Speicherskripte bleiben unverändert.
+
+Verschlüsselung weiterhin AES-256-GCM mit PBKDF2-SHA256 und600000 Iterationen, frischem Salt und IV. Der gesamte Anwendungscode liegt ausschließlich in verschlüsselter Nutzlast. Passwort und entschlüsselte Quelle werden nicht veröffentlicht. Parsergestützte Einfügung der Abmeldung am tatsächlichen Body-Ende geprüft; sämtliche115 ursprünglichen Skriptblöcke bytegleich übernommen.
+
+Die bei der Vorprüfung nach Navigation entdeckte Schwäche der Tab-Kopiersperre wurde mit einer zusätzlichen exklusiven Browser-Sperre korrigiert. Acht-Stunden-Limit, nicht exportierbarer Sitzungsschlüssel und Abmeldung bleiben erhalten.
+
+Prüfungen:83 private Funktionsgruppen und8 Sitzungsmodellfälle bestanden; unabhängige WebCrypto-Entschlüsselung, falsches/richtiges Passwort, Reload, Zurück/Vorwärts, nach Navigation kopierte Sitzung, Abmeldung/Wiederanzeige, kontrollierter Acht-Stunden-Ablauf und Uhr-Rückstellung im Browser geprüft. Abgelaufene kopierte Wiederherstellung bleibt gesperrt. Die Sitzungskopie wurde kontrolliert mit kopiertem Sitzungsdatensatz und Tabkennung geprüft; keine Behauptung einer manuell angeklickten Browser-Duplizieren-Funktion oder echter Browser-Neustartwiederherstellung. Ein isolierter MutationObserver-Hinweis trat in einem früheren Frame-History-Test auf und war in der abschließenden gesonderten Reload-/Navigationsprüfung nicht reproduzierbar; bestehende Anwendungsskripte wurden deswegen nicht geändert.
+
+Verifizierter Trapez-Sollfall ergibt unverändert971,94 Euro; Kunden-PDF-Ausgabe meldet Download gestartet. Die Download-Ereignisabnahme des Test-Frames war nicht verfügbar; PDF-Erzeugung ist zusätzlich durch die bestehenden automatischen Prüfungen abgedeckt.
+
+Vorheriger öffentlicher Commit:4008e06ba16c037670388eae10c8086604dbcc0a. Dieser Stand bleibt über Git wiederherstellbar. Freigegebener privater Quellcommit:a87e4c57acb02d5278e57b26518123aad0efcf83. Verschlüsselte Datei SHA-256:355e1d270205a1de88d1da35ebeeae74948a3d2237106d59d8db7c0fef2c55f3.
+
+Auslieferungsabgleich und Nachprüfung werden nach dem Push getrennt dokumentiert.
