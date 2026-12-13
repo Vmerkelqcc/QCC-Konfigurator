@@ -120,3 +120,7 @@ Verifizierter Trapez-Sollfall ergibt unverändert971,94 Euro; Kunden-PDF-Ausgabe
 Vorheriger öffentlicher Commit:4008e06ba16c037670388eae10c8086604dbcc0a. Dieser Stand bleibt über Git wiederherstellbar. Freigegebener privater Quellcommit:a87e4c57acb02d5278e57b26518123aad0efcf83. Verschlüsselte Datei SHA-256:355e1d270205a1de88d1da35ebeeae74948a3d2237106d59d8db7c0fef2c55f3.
 
 Auslieferungsabgleich und Nachprüfung werden nach dem Push getrennt dokumentiert.
+
+### Bestätigte Nachprüfung der Veröffentlichung
+
+GitHub Pages liefert die neue verschlüsselte Datei bytegleich aus. Tatsächlicher öffentlicher Händler-Link im Browser geprüft: VMX-Anmeldung ohne Versionsnummer, korrektes Passwort, Reload mit gültiger Sitzung, neuer Rechneraufbau, unveränderter Trapez-Sollpreis971,94 Euro, PDF-Ausgabe mit Abschlussmeldung sowie Abmeldung und erneuter Reload mit Anmeldeseite. Keine Browserfehler in diesem abschließenden öffentlichen Ablauf. Veröffentlichungscommit4e70c3c0126a50e4b5061a6e2bc7e2723c1445b4.
