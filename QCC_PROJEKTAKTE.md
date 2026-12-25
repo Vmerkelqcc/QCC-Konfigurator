@@ -124,3 +124,11 @@ Auslieferungsabgleich und Nachprüfung werden nach dem Push getrennt dokumentier
 ### Bestätigte Nachprüfung der Veröffentlichung
 
 GitHub Pages liefert die neue verschlüsselte Datei bytegleich aus. Tatsächlicher öffentlicher Händler-Link im Browser geprüft: VMX-Anmeldung ohne Versionsnummer, korrektes Passwort, Reload mit gültiger Sitzung, neuer Rechneraufbau, unveränderter Trapez-Sollpreis971,94 Euro, PDF-Ausgabe mit Abschlussmeldung sowie Abmeldung und erneuter Reload mit Anmeldeseite. Keine Browserfehler in diesem abschließenden öffentlichen Ablauf. Veröffentlichungscommit4e70c3c0126a50e4b5061a6e2bc7e2723c1445b4.
+
+## 25.12.2026 – Aktualisierte verschlüsselte Händlerfassung
+
+Der [Blechkonfigurator](https://vmerkelqcc.github.io/QCC-Konfigurator/haendler.html) enthält die überarbeitete Winkeldarstellung und Zuordnung des Schnittversatzes im Wangen-PDF sowie die Korrekturen am Fenstersteg und am vorderen Gaubenkranz. Die Preistabelle und das Anmeldeverfahren bleiben unverändert.
+
+Die [Veröffentlichung](https://github.com/Vmerkelqcc/QCC-Konfigurator/commit/2d9a0d50fb3cb6367bd5fda97f66c448eba2e957) hat ausschließlich die verschlüsselte Händlerdatei aktualisiert. Der [vorherige Stand](https://github.com/Vmerkelqcc/QCC-Konfigurator/commit/b11927ed529590b85ae77004e74791eaac157cda) bleibt über die Versionshistorie wiederherstellbar.
+
+Vor dem Upload wurden Anmeldung, Neuladen, Abmeldung, die simulierte Sitzungsgrenze und ein Wangenbeispiel lokal im Browser geprüft. GitHub Pages lieferte die geprüfte Datei bytegleich aus. Am öffentlichen Link wurde die Anmeldesperre beim Öffnen und Neuladen bestätigt. Eine erneute Anmeldung am öffentlichen Link war nicht Teil der Nachprüfung.
